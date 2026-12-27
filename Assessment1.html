@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>Shreya Raj</h1>
+        <p>First-Year B.Tech CSE Student</p>
+        <p>Learning Web Development</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="images/profile.jpg"
+              alt="Profile photo of Shreya Raj"
+              width="150">
+
+            <p class="intro-text>
+                Hello! I am Shreya Raj, a first-year B.Tech
+                Computer Science student. I enjoy learning
+                new technologies and exploring web development.
+                I am currently learning HTML and CSS to build
+                my own websites.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Problem Solving</li>
+                <li>Communication</li>
+                <li>Teamwork</li>
+            </ul>
+        </section>
+
+        <section id="hobbies">
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Dancing</li>
+                <li>Content Creation</li>
+                <li>Playing Sports</li>
+                <li>Exploring New places</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="get">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name"
+                       required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age"
+                       min="13" max="100"
+                       placeholder="Enter your age"
+                       required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          placeholder="Write your message"
+                          required></textarea>
+
+                <button type="submit">Send</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shreya Raj. Made with HTML and CSS.</p>
+    </footer>
+
+</body>
+</html>
