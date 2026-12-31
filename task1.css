@@ -38,7 +38,7 @@ h1 {
     position: relative;
 }
 
-
+git pull origin main --rebase
 
 /* Table styling */
 table {
