@@ -1,0 +1,108 @@
+/* Clean reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Soft pastel gradient background */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #f5f3ff 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    color: #3f3f46;
+}
+
+/* Bio Data Card */
+.card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 580px;
+    padding: 36px 32px;
+    border-radius: 20px;
+    box-shadow: 0 12px 32px rgba(190, 24, 93, 0.12);
+    border: 1px solid #fbcfe8;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #9d174d;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+    position: relative;
+}
+
+
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #f3e8ff;
+}
+
+tr {
+    transition: background-color 0.2s ease;
+}
+
+tr:hover {
+    background-color: #fdf2f8;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #f5d0fe;
+    vertical-align: top;
+}
+
+tr:last-child th,
+tr:last-child td {
+    border-bottom: none;
+}
+
+th {
+    width: 34%;
+    background-color: #fdf2f8;
+    color: #831843;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+td {
+    color: #3f3f46;
+    font-size: 0.98rem;
+    line-height: 1.5;
+}
+
+/* Hobby pills */
+ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+li {
+    background-color: #f3e8ff;
+    color: #6b21a8;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+li:hover {
+    background-color: #e9d5ff;
+    transform: translateY(-2px);
+}

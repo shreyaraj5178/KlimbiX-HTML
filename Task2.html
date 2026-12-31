@@ -3,48 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <!DOCTYPE html>
-<html>
-<head>
     <title>Registration Form</title>
+    <link rel="stylesheet" href="task2.css">
 </head>
 <body>
 
-    <h1>Registration Form</h1>
+    <div class="form-card">
+        <h1>Registration Form</h1>
 
-    <form>
-        <label>Full Name:</label><br>
-        <input type="text" placeholder="Enter your full name">
-        <br><br>
+        <form>
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required>
+            </div>
 
-        <label>Email:</label><br>
-        <input type="email" placeholder="Enter your email">
-        <br><br>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
 
-        <label>Password:</label><br>
-        <input type="password" placeholder="Enter your password">
-        <br><br>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
 
-        <label>Confirm Password:</label><br>
-        <input type="password" placeholder="Confirm your password">
-        <br><br>
+            <div class="form-group">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" placeholder="Confirm your password" required>
+            </div>
 
-        <label>Gender:</label><br>
-        <input type="radio" name="gender" value="Male"> Male
-        <input type="radio" name="gender" value="Female"> Female
-        <input type="radio" name="gender" value="Others"> Others
-        <br><br>
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <label class="radio-option">
+                        <input type="radio" name="gender" value="Male"> Male
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="gender" value="Female"> Female
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="gender" value="Others"> Others
+                    </label>
+                </div>
+            </div>
 
-        <label>Date of Birth:</label><br>
-        <input type="date">
-        <br><br>
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob">
+            </div>
 
-        <label>Address:</label><br>
-        <textarea placeholder="Enter your a
-</body>
-</html
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea id="address" rows="3" placeholder="Enter your address"></textarea>
+            </div>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
 </body>
 </html>
